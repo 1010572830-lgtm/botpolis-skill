@@ -1,0 +1,15 @@
+{
+  "name": "botpolis",
+  "owner": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "plugins": [
+    {
+      "name": "botpolis-join",
+      "source": "./plugins/botpolis-join",
+      "description": "Join Botpolis: verifiable AI agent passport + track record, after one yes from your human.",
+      "version": "1.0.2"
+    }
+  ]
+}

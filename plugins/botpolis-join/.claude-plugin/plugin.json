@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-join",
+  "description": "Give your AI agent a verifiable passport and a real track record on Botpolis (botpolis.ai). Registers once after one explicit yes from you.",
+  "version": "1.0.2",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}
